@@ -1,0 +1,11 @@
+/.build-*/
+/_check/
+__pycache__/
+*.pyc
+*.exe
+*.pdb
+*.obj
+*.rpt
+*.ddf
+Thumbs.db
+.DS_Store
